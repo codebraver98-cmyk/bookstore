@@ -1,0 +1,317 @@
+body{
+    background-color: ghostwhite;
+}
+#qoutes-section{
+    display: flex;
+    top: 100px;
+    justify-self:center;
+    width: 800px;
+    background-color: rgb(237, 217, 255);
+    margin-bottom: 70px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 10px rgb(168, 168, 168);
+}
+nav{
+    z-index: 1;
+    position: fixed;
+    width: 100%;
+    padding-top: 10px;
+    padding-bottom: 1px;
+    margin-bottom: 30px;
+    background-color: aliceblue;
+    box-shadow: 0px 4px 20px rgb(168, 168, 168);
+}
+nav ul{
+    margin-left: 150px;
+}
+nav ul li{
+    display: inline-block;
+    margin-left: 30px;
+    padding: 1%;
+}
+nav ul li:hover{
+    background-color: rgb(230, 230, 230);
+    
+    border-radius: 20px;
+}
+.topsale-card{
+    position: relative;
+    top: 100px;
+    display: inline-block;
+    justify-items: center;
+    border-radius: 30px;
+    width: 500px;
+    box-shadow: 0px 4px 20px rgb(168, 168, 168);
+    margin-bottom: 150px;
+}
+.topsale-img{
+    display: flex;
+    justify-self: center;
+    width: 150px;
+    margin-top: 20px;
+    margin-bottom: -30px;
+}
+#book-image{
+    width: 150px;
+    margin-top: 40px;
+    margin-bottom: -30px;
+    float:left;
+    margin-left: 23px;
+}
+#book-title{
+    font-family: sans-serif;
+    margin-bottom: -30px;
+    color: black;
+    font-size: 17px;
+    margin-top: 35px;
+    margin-bottom: -40px;
+    padding-left: 20px;
+}
+#book-author{
+    font-style: italic;
+    color: black;
+    margin-top: 50px;
+    margin-bottom: -40px;
+    margin-left: -50px;
+    padding-left: 70px;
+}
+#book-description{
+    color: black;
+    margin-left: 170px;
+    margin-top: 30px;
+    padding:20px;
+}
+.topsale-name{
+    display: flex;
+    font-family: sans-serif;
+    justify-self: center;
+    margin-bottom: -30px;
+    color: black;
+    font-size: 17px;
+    text-align: center;
+    margin-top: 15px;
+    
+}
+.topsale-prix{
+    display: flex;
+    justify-self: center;
+    margin-bottom: -20px;
+    color: black;
+}
+#topsale-btn{
+    position:relative;
+    top: -70px;
+    background-color: rgb(98, 11, 11);
+    color: white;
+    border: 0px;
+    border-radius: 30px;
+    margin-left:50px;
+    padding: 10px;
+}
+.topsale-btn:hover{
+    background-color: rgb(135, 52, 52);
+}
+#tpsalesintro{
+    position: relative;
+    top: 100px;
+    font-family: fantasy;
+    padding-left: 2%;
+    font-size: 500%;
+    color: black;
+    text-align: center;
+    text-shadow: 0px 4px 10px rgb(168, 168, 168);
+    margin-bottom: 50px;
+}
+#container{
+    display: flex;
+    justify-self: center;
+}
+#search-input{
+    position: fixed;
+    top: 20px;
+    margin-right:300px ;
+    display: flex;
+    justify-self: end;
+    background-color: rgb(230, 230, 230);
+    border: 0px;
+    border-radius: 30px;
+    padding: 10px;
+    padding-left: 30px;
+    padding-right: 150px;
+    color: black;
+    z-index: 2;
+}
+#search-btn{
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: rgb(230, 230, 230);
+    border: 0px;
+    border-radius: 30px;
+    padding: 15px;
+    padding-top: 7px;
+    color: black;
+    margin-right: 200px;
+    z-index: 2;
+}
+#search-btn:hover{
+    background-color: rgb(200, 200, 200);
+}
+#search-input:hover{
+    background-color: rgb(200, 200, 200);
+}
+#darkmode-btn{
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: rgb(230, 230, 230);
+    border: 0px;
+    border-radius: 30px;
+    padding: 15px;
+    padding-top: 7px;
+    color: black;
+    margin-right: 130px;
+    z-index: 2;
+}
+#darkmode-btn:hover{
+    background-color: rgb(200, 200, 200);
+}
+#quote-text{
+    font-family: serif;
+    font-size: 25px;
+    color: black;
+    margin-left: 50px;
+    margin-top: 70px;
+}
+#quote-author{
+    font-family: sans-serif;
+    font-size: 20px;
+    color: black;
+    margin-right: 70px;
+    margin-top: 180px;
+}
+#new-quote-btn{
+    width: 50px;
+    height: 50px;
+    border: 0px;
+    background-color: transparent;
+}
+h3{
+    position: relative;
+    top: 100px;
+    text-align: center;
+    font-family: fantasy;
+    color: black;
+    text-shadow: 0px 4px 10px rgb(168, 168, 168);
+}
+
+@media (max-width: 992px){
+    #search-input{
+        padding-right: 70px;
+    }
+    #darkmode-btn{
+        margin-right: 70px;
+    }
+    #quotes-section{
+        width: 600px;
+    }
+}
+@media (max-width: 768px){
+    #search-input{
+        padding-right: 50px;
+        right: 10px;
+    }
+    #darkmode-btn{
+        margin-left: 50px;
+        right: 10px;
+    }
+    #search-btn{
+        margin-right: 50px;
+    }
+    #quotes-section{
+        width: 90px;
+    }
+    #tpsalesintro{
+        font-size: 300%;
+    }
+    .topsale-card{
+        width: 400px;
+    }
+}
+@media (max-width: 450px){
+    #search-input{
+        position:relative;
+        top: -80px;
+        left: 250px;
+        padding-right: 30px;
+        padding-left: 20px;
+        z-index: 2;
+    }
+    #darkmode-btn{
+        margin-right: 10px;
+        z-index: 1;
+    }
+    #search-btn{
+        margin-right: 10px;
+        z-index: 1;
+    }
+    #quotes-section{
+        width: 70px;
+    }
+    #tpsalesintro{
+        font-size: 200%;
+    }
+    .topsale-card{
+        width: 300px;
+    }
+    #book-image{
+        width: 90px;
+    }
+    nav{
+        position:fixed;
+        padding-top: 5px;
+        padding-bottom: 10px;
+    }
+    nav ul{
+        margin-left: 20px;
+    }
+    nav ul li{
+        padding:2%;
+    }
+}
+#footer{
+    position: relative;
+    width: 100%;
+    background-color: rgb(98,11,11);
+    text-align: center;
+    padding: 10px;
+    color: rgb(249, 248, 248);
+}
+.bigitem{
+    position: relative;
+    top: 100px;
+    border-radius: 20px;
+    display: inline-block;
+    justify-items: center;
+    border-radius: 30px;
+    width: 500px;
+    height: 30px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 4px 20px rgb(168, 168, 168);
+}
+.itemimage{
+    position: relative;
+    height: 25px;
+    padding: 2px;
+    float: left;
+}
+.itemname{
+    position: relative;
+    text-align: center;
+    color: black;
+}
+.remove{
+    position: relative;
+    float: right;
+
+}
